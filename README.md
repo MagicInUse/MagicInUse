@@ -8,7 +8,7 @@ I'm a passionate full-stack web developer with a strong foundation in various pr
 
 ### 🔭 I'm currently working on
 - DevOps, SecOps & SRE infrastructure engineering
-- Web applications with React and Node.js
+- Web applications with Next.js, React, and Node.js
 - Projects involving ESP32 microcontrollers and C++
 
 ### 🌱 I'm currently learning
