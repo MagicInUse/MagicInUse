@@ -12,15 +12,15 @@ I'm a passionate full-stack web developer with a strong foundation in various pr
 - Projects involving ESP32 microcontrollers and C++
 
 ### 🌱 I'm currently learning
-- AlmaLinux, Ansible & Docker
+- AlmaLinux, Ansible, Docker, Windows Server, vLLM
 - Advanced React techniques and patterns
 - C++ for hardware programming
 
 ### 💻 Tech Stack
 - **Languages:** JavaScript, TypeScript, C#, C++, HTML, CSS
 - **Frameworks/Libraries:** Next.js, React, Express, Node.js, Tailwind CSS, Expo
-- **Tools:** Git, Vite, ESLint, cPanel, pgAdmin, MongoDB Compass
-- **Other Skills:** 3D Printing, CNC Machining, Computer Building, Networking
+- **Tools:** Git, Vite, Ansible, VS Code
+- **Other Skills:** 3D Printing, CNC Machining, Computer Building, System Admin Networking
 
 ### 👯 I'm looking to collaborate on
 - Open-source web applications
@@ -33,7 +33,7 @@ I'm a passionate full-stack web developer with a strong foundation in various pr
 - [X/Twitter](https://x.com/MagicInUse)
 
 ### ⚡ Fun facts
-- Before transitioning to software development, I spent 9 years working in PCB/PCA manufacturing
+- Before transitioning to software development, I spent 10 years working in PCB/PCA manufacturing
 - I stream on [Twitch](https://twitch.tv/magicinuse) and play guitar, sometimes simultaneously
 - I've been tinkering with custom game maps since the early days of Starcraft and Warcraft III
 
