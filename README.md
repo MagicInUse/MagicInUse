@@ -2,7 +2,7 @@
 
 **Infrastructure Engineer | Full-Stack Developer | Hardware Enthusiast**
 
-I'm a developer who loves finding the friction in a system and engineering it away. With 10 years of experience in PCB/PCA manufacturing before transitioning to software, I have a unique perspective on bridging hardware limitations with intuitive software solutions. Whether I'm spinning up infrastructure, building out a SaaS, or reverse-engineering an API to build a better UX, I build tools that work.
+I'm the kind of guy who loves finding the friction in a system and engineering it away. With 10 years of experience in PCB/PCA manufacturing before transitioning to software, I have a unique perspective on bridging hardware limitations with intuitive software solutions. Whether I'm spinning up infrastructure, building out a SaaS, or reverse-engineering an API to build a better UX, I build tools that work.
 
 My tech playground: [MagicApps.dev](https://magicapps.dev) 🔮🪄🎩
 
