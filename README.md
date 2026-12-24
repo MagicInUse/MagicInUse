@@ -42,7 +42,7 @@ Now it's multi-tenant databases, containers, and the network underneath them. I 
 
 <p align="center"><a href="https://jacobnorr.me/showcase/ptir"><img src="assets/road-1.svg" alt="Stops 0 to 2: you ask for jacobnorr.me, Cloudflare takes the request at the edge, and Traefik answers on a cloud server with a public address."></a><a href="https://jacobnorr.me/showcase/ptir"><img src="assets/road-2.svg" alt="Stops 3 to 5: a WireGuard tunnel gets past the double NAT, a second Traefik on the home server picks the service, and a scanned, read-only container serves the page."></a></p>
 
-My site is served from a machine at home, and so is MagicStickBot. My internet provider doesn't give me a public address, so I built a way around it: a small cloud server holds the address and passes each request through a WireGuard tunnel. The whole path is written in Ansible, so I can rebuild a host, and every image is scanned before it goes live. I call it Ptír, short for palantír. [See how it works](https://jacobnorr.me/showcase/ptir).
+My site is served from a machine at home. My internet provider doesn't give me a public address, so I built a way around it: a small cloud server holds the address and passes each request through a WireGuard tunnel. The whole path is written in Ansible, so I can rebuild a host, and every image is scanned before it goes live. I call it Ptír, short for palantír. [See how it works](https://jacobnorr.me/showcase/ptir).
 
 <h3 align="center"><img src="assets/heading-workshop.svg" alt="Also in the workshop"></h3>
 
