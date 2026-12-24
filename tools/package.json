@@ -1,0 +1,12 @@
+{
+  "name": "profile-artwork",
+  "private": true,
+  "type": "module",
+  "description": "Draws the images in ../assets from content.mjs",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "fontkit": "3.1.1"
+  }
+}
